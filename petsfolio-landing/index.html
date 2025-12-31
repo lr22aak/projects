@@ -1,0 +1,723 @@
+﻿ <!doctype html>
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+	<head>
+    <title>Petsfolio</title>
+    <meta charset="utf-8"> 
+    <!-- Responsive meta tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    
+    <!-- CSS -->
+    <link rel="icon" href="_ui/images/favicon.png" type="image/png">   
+    <link rel="stylesheet" type="text/css" href="_ui/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/bootstrap-theme.min.css">
+     <link href="http://netdna.bootstrapcdn.com/twitter-bootstrap/2.2.2/css/bootstrap-combined.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" media="screen" href="http://tarruda.github.com/bootstrap-datetimepicker/assets/css/bootstrap-datetimepicker.min.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="_ui/css/responsive.css">
+    <!--[if IE]>
+      <script src="_ui/js/html5.js"></script>
+    <![endif]--> 
+<style>
+    label#successmessage{
+        color: green;
+        display: block;
+        margin-top: 15px;
+        text-align: center;
+    }
+    label#unsuccessmessage{
+        color: red;
+        display: block;
+        margin-top: 15px;
+        text-align: center;
+    }
+    .pac-container {
+        z-index: 9999 !important;
+    }
+</style>
+  </head>
+  <body>
+<div id="wrapper">
+    <header id="header" class="header">
+        <div class="container">
+            <div class="row">
+                <div class="navbar navbar-default" role="navigation">
+                    <div class="navbar-wrapper">
+                        <div class="container navbar-container">
+                            <div class="navbar-header logo">
+                                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#collapsible-nav">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+                                <a class="navbar-brand main_logo" href="index.html">
+                                    <img src="_ui/images/logo.png" alt="logo">
+                                </a>
+                                <a class="navbar-brand stycky_logo" href="index.html">
+                                    <img src="_ui/images/logo-2.png" alt="logo">
+                                </a>
+                            </div>                
+                            <div class="collapse navbar-collapse" id="collapsible-nav">
+                                <ul class="nav navbar-nav navbar-right js-anonymous-header">
+                                    <li><a href="#wrapper" data-toggle="collapse" data-target="#collapsible-nav">Home</a></li>
+                                    <li><a href="#how_works" data-toggle="collapse" data-target="#collapsible-nav">How it Works</a></li>
+                                    <li><a href="#about" data-toggle="collapse" data-target="#collapsible-nav">About Us</a></li>
+                                    <li><a href="#testimonials" data-toggle="collapse" data-target="#collapsible-nav">Testimonials</a></li>
+                                    <li><a href="#our_fees" data-toggle="collapse" data-target="#collapsible-nav">Packages</a></li>
+                                    <li><a href="#lovers" data-toggle="collapse" data-target="#collapsible-nav">Trainee</a></li>
+                                    <li><a href="#our_app" data-toggle="collapse" data-target="#collapsible-nav">App</a></li>
+                                    <li><a href="#certified" data-toggle="collapse" data-target="#collapsible-nav">Certified</a></li>
+                                    <li><a href="#contact" data-toggle="collapse" data-target="#collapsible-nav">Contact</a></li>
+                                </ul> 
+                            </div>
+                        </div>
+                    </div>
+                    <!-- navbar ends here -->
+                </div>
+            </div>
+        </div> 
+    </header>
+        <!-- /header -->
+        
+        <section id="main">
+            <div class="banner clearfix">
+                <div class="container"> 
+                    <div class="row">
+                        <div class="banner_content">
+                            <div class="content">
+                                <div class="left col-sm-7">
+                                    <h2>The Dog Walker You can Trust</h2>
+                                    <p>Our Exclusive Services: Dog Walking | Dog Grooming | Dog Training | Dog Boarding</p>
+                                </div>
+                                <div class="book-frm right col-sm-4 pull-right">
+                                    <form method="post">
+                                        <div class="appointment-form-wrapper text-center clearfix">
+                                            <div class="content">
+                                                <h3>Book an Appointment with us</h3>
+                                                <p>we visit your place for more details</p>
+                                            </div>
+                                            <div class="inpt_fields">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                    <input type="text" id="name" name="Name" placeholder="Name" class="form-control"></div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                    <input type="text" id="phone" name="Phone" placeholder="Phone" class="form-control"></div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <div id="datetimepicker" class="input-append date">
+                                                          <input type="text" id="dtime" name="dtime" placeholder="Select Date Time" class="form-control"></input>
+                                                          <span class="add-on">
+                                                            <i data-time-icon="icon-time" data-date-icon="icon-calendar"></i>
+                                                          </span>
+                                                        </div>                                           
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <input id="pacinput" name="pacinput" type="text" placeholder="Enter a location" class="form-control">
+                                                    </div>
+                                                    <div id="map" style="display:none;"></div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <select class="form-control" id="sel1" name="sel1">
+                                                            <option value="dogwalking">Dog Walking</option>
+                                                            <option value="doggrooming">Dog Grooming</option>
+                                                            <option value="dogtraining">Dog Training</option>
+                                                            <option value="dogboarding">Dog Boarding</option>
+                                                        </select>                                                        
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <textarea id="msg" name="msg" cols="40" rows="4" placeholder="Your Message"></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <p id="successmessage"></p>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                    <input type="submit" id="get_appnt" name="submit" value="Get Appointment"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- <div class="wpcf7-response-output wpcf7-display-none"></div> -->
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="official">
+                           <div class="left">
+                               <img src="_ui/images/Telangana_Police_Logo.png" alt="image">
+                           </div>
+                           <div class="right">
+                               <p>Official Vendor of Telangana Police</p>
+                           </div>
+                        </div>
+                        <!-- official section ends here -->
+                    </div>
+                </div>
+            </div>
+            <!-- banner -->
+
+            <div id="how_works" class="how_works clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="content text-center">
+                            <h2>How Does It Work</h2>
+                            <p>4 Easy Steps</p>
+                        </div>
+                        <div class="content_2">
+                            <img src="_ui/images/four-steps.png" alt="images">
+                        </div>
+                        <!-- content2 ends here -->
+                    </div>
+                </div>
+            </div>
+            <!-- how_works  section ends here-->
+
+            <div id="about" class="about_us clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="double-heading content text-center">
+                            <h3>About</h3>
+                            <h2>About Us</h2>
+                            <p>We will treat every pet with a similar sympathy that we would expect for our own pets.</p>
+                        </div>
+                        <div class="content">
+                            <div class="left right col-sm-6 pull-right">
+                                <img src="_ui/images/Slider_01.png" alt="image">
+                            </div>
+                            <div class="left col-sm-6">
+                                <p>Pet Care Clinic gives veterinary care, preparing and boarding for your family pets. Our administrations incorporate safeguard solution, routine inoculations, surgical and dental methods, inside pharmaceutical and crisis mind.</p>
+                                <ul>
+                                    <li>Pet grooming</li>
+                                    <li>Bedding Guide</li>
+                                    <li>Pet Vaccinations</li>
+                                    <li>Wellness Exams</li>
+                                    <li>Support Adoption</li>
+                                    <li>Discounted service</li>
+                                </ul>
+                                <p>Pet Care Clinic is a full administration creature healing center and will take both crisis cases and less restorative, surgical and accidental issues of your loving pet.</p>
+                                <button type="button" class="btn btn-about booknow" data-toggle="modal" data-target="#myModal">Know more</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- about_us  section ends here-->
+
+            <div id="testimonials" class="testimonials clearfix">
+                <div class="container">
+                    <div class="row">
+                        <h2>See What Our Clients Says</h2>
+                        <div class="testi_slider owl-carousel text-center">
+                            <div class="item">
+                                <div class="slider_cont">
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <img src="_ui/images/client_img.jpg" alt="image">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <p>I only walk my dog using Petsfolio It's the new way to own a pet. They take all the hard parts of owning a dog out and leave you with a happy puppy.</p>
+                                        <h3>Henry L.</h3>
+                                        <h4>Los Angeles, CA</h4>
+                                    </div>
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <iframe src="https://www.youtube.com/embed/PN-MjUC4f9k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="slider_cont">
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <img src="_ui/images/clinet_img3.jpg" alt="image">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <p>I only walk my dog using Petsfolio It's the new way to own a pet. They take all the hard parts of owning a dog out and leave you with a happy puppy.</p>
+                                        <h3>Henry L.</h3>
+                                        <h4>Los Angeles, CA</h4>
+                                    </div>
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <iframe src="https://www.youtube.com/embed/PN-MjUC4f9k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="item">
+                                <div class="slider_cont">
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <img src="_ui/images/client_img23.jpg" alt="image">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <p>I only walk my dog using Petsfolio It's the new way to own a pet. They take all the hard parts of owning a dog out and leave you with a happy puppy.</p>
+                                        <h3>Henry L.</h3>
+                                        <h4>Los Angeles, CA</h4>
+                                    </div>
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <iframe src="https://www.youtube.com/embed/PN-MjUC4f9k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="item">
+                                <div class="slider_cont">
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <img src="_ui/images/client_img.jpg" alt="image">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <p>I only walk my dog using Petsfolio It's the new way to own a pet. They take all the hard parts of owning a dog out and leave you with a happy puppy.</p>
+                                        <h3>Henry L.</h3>
+                                        <h4>Los Angeles, CA</h4>
+                                    </div>
+                                    <div class="col-sm-3">
+                                        <div class="content">
+                                            <iframe src="https://www.youtube.com/embed/PN-MjUC4f9k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- testimonials section ends here -->
+
+            <div id="our_fees" class="our_fees clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="double-heading content text-center">
+                            <h3>Packages</h3>
+                            <h2>Our Packages</h2>
+                            <p>Prices may vary from region to region and these costs are estimates in an average care.</p>
+                        </div>
+                        <div class="content text-center">
+                            <div class="pricing col-sm-4">
+                                <div class="pricing_content">
+                                    <div class="pricing_head">
+                                        <h3><i class="fa fa-inr" aria-hidden="true"></i><strong> 4000/-</strong> <small>/Month</small></h3>
+                                        <h4>Dailyfolio</h4>
+                                        <p>6 days a week</p>
+                                    </div>
+                                    <ul>
+                                        <li>Morning Walk</li>
+                                        <li>Evening Walk</li>
+                                        <li>Cleaning the dog</li>
+                                        <li>Brushing the dog</li>
+                                    </ul>
+                                    <div class="pricing_foot">
+                                        <button type="button" class="btn price_btn booknow" data-toggle="modal" data-target="#myModal">Book Now</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pricing col-sm-4">
+                                <div class="pricing_content">
+                                    <div class="pricing_head">
+                                        <h3><i class="fa fa-inr" aria-hidden="true"></i><strong>2500/-</strong> <small>/Month</small></h3>
+                                        <h4>Weeklyfolio</h4>
+                                        <p>4 visits per month</p>
+                                    </div>
+                                    <ul>
+                                        <li>Dog shampoo Bath</li>
+                                        <li>Dog combing</li>
+                                        <li>Ears cleaning</li>
+                                    </ul>
+                                    <div class="pricing_foot">
+                                        <button type="button" class="btn price_btn booknow" data-toggle="modal" data-target="#myModal">Book Now</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pricing col-sm-4">
+                                <div class="pricing_content">
+                                    <div class="pricing_head">
+                                        <h3><i class="fa fa-inr" aria-hidden="true"></i><strong>3500/-</strong> <small>/Month</small></h3>
+                                        <h4>Monthlyfolio</h4>
+                                        <p>1 visit per month</p>
+                                    </div>
+                                    <ul>
+                                        <li>Deworming</li>
+                                        <li>Dog bath (tick + shampoo)</li>
+                                        <li>Dog combing</li>
+                                        <li>Nail clipping</li>
+                                        <li>Ears cleaning</li>
+                                        <li>Vet @ home -Health checkup</li>
+                                    </ul>
+                                    <div class="pricing_foot">
+                                        <button type="button" class="btn price_btn booknow" data-toggle="modal" data-target="#myModal">Book Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- our_fees section ends here-->
+
+            <div id="lovers" class="lovers clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="content text-center">
+                            <h2>Our Team</h2>
+                            <p>Are you a dog lover with pet care experience? Want to earn money working with dogs? Learn more about becoming a Wag! certified dog walker and sitter in your city.</p>
+                            <ul>
+                                <li><img src="_ui/images/web_walker_1.png" alt="images"></li>
+                                <li><img src="_ui/images/web_walker_2.png" alt="images"></li>
+                                <li><img src="_ui/images/web_walker_1.png" alt="images"></li>
+                                <li><img src="_ui/images/web_walker_2.png" alt="images"></li>
+                                <li><img src="_ui/images/web_walker_1.png" alt="images"></li>
+                            </ul>
+                            <button type="button" class="btn btn-lg booknow" data-toggle="modal" data-target="#myModal">Click Here To Join Us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- lovers section ends here -->
+
+            <div class="feeding clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="content text-center">
+                            <img src="_ui/images/charity-heart.png" alt="charity-heart">
+                            <h2>Feeding Shelter Dogs with Each Walk!</h2>
+                            <p>Our Goal is to Donate 1,000,000 Meals!</p>
+                        </div>
+                        <div class="partner_ship text-center">
+                            <h4>In Partnership With:</h4>
+                            <img src="_ui/images/blue_cross.png" alt="partner_ship logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- feeding section ends here -->
+
+            <div id="our_app" class="our_app clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="content">
+                            <div class="left col-sm-5">
+                                <div class="content">
+                                    <img class="pull-right" src="_ui/images/phone.png" alt="images">
+                                </div>                          
+                            </div>
+                            <div class="left right col-sm-7">
+                                <div class="content">
+                                    <h2>Petsfolio App</h2>
+                                    <h6>Download For Free</h6>
+                                    <p><q>" Our App is like having a dog-loving neighbor! "</q></p>
+                                    <ul>
+                                        <li>Dog Walker Profile</li>
+                                        <li>Dog walk daily report</li>
+                                        <li>Live Tracking</li>
+                                        <li>Book On-demand</li>
+                                        <li>Pause &amp; Resume walk</li>
+                                        <li>Secure Walker Identification</li>
+                                    </ul>
+                                    <div class="app_btn">
+                                        <a href="#" class="btn apple">
+                                            <span class="image"><img src="_ui/images/apple.png" alt="image"></span>
+                                            <span class="text">
+                                                <small>download on the</small>
+                                                <strong>Apple Store</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+
+                                    <div class="app_btn app_btn2">
+                                        <a href="#" class="btn apple play_store">
+                                            <span class="image"><img src="_ui/images/play_market.png" alt="image"></span>
+                                            <span class="text">
+                                                <small>download on the</small>
+                                                <strong>Google Play</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- our_app section ends here -->
+
+            <div id="certified" class="certified clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="content">
+                                <div class="col-sm-6 pull-right">
+                                    <h2>Certified Trust & Safety</h2>
+                                    <p>Rest easy knowing your dog is in good care with a certified Wag! pet care professional. Dog walkers and dog sitters on Wag! have passed a rigorous screening process to become Wag! Certified and all Wag! dog care services are bonded and covered by premium pet insurance.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <ul>
+                                        <li>
+                                            <div class="certified_icon">
+                                                <img src="_ui/images/wag-certified.png" alt="image">
+                                            </div>
+                                            <h4>Insured and Bonded</h4>
+                                        </li>
+                                        <li>
+                                            <div class="certified_icon">
+                                                <img src="_ui/images/insured-bonded.png" alt="image">
+                                            </div>
+                                            <h4>Petsfolio Certified</h4>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- certified section ends here -->
+
+            <div id="contact" class="map clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="content text-center">
+                                <h2>We able to Reach</h2>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <img src="_ui/images/Google-Maps.png" alt="map images">
+            </div>
+            <!-- appointment -->
+
+        </section>
+        <!-- /main -->
+        
+        <footer id="footer" class="footer clearfix">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="content text-center">
+                            <p>Copyright 2018 - Petsfolio by Infasta. All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- /footer -->
+
+        <div class="book-popup">
+            <div class="popfrm-content">
+                <div class="pop-frm">
+                </div>
+                <span class="pop-cls">x</span>
+            </div>
+        </div>
+
+<!-- pop up form -->
+
+    </div>
+    <!-- /container -->
+
+<!--JS-->
+<script>window.jQuery || document.write('<script src="_ui/js/vendor/jquery-3.1.0.min.js"><\/script>')</script> 
+<script type="text/javascript" src="_ui/js/respond.min.js"></script> 
+<script type="text/javascript" src="_ui/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="http://tarruda.github.com/bootstrap-datetimepicker/assets/js/bootstrap-datetimepicker.min.js">
+</script>
+<script type="text/javascript" src="_ui/js/owl.carousel.js"></script>
+<script type="text/javascript" src="_ui/js/main.js"></script>
+<script type="text/javascript"> 
+    $(document).ready( function() {
+
+        $('.booknow').click(function(e) {
+            e.preventDefault();
+            $('.book-popup').show();
+            $('.pop-frm').contents().remove();            
+            $(".book-frm form").appendTo(".pop-frm");
+            $('body').css('overflow','hidden');
+        });
+        $('.pop-cls').click(function(e) {
+            e.preventDefault();
+            $('.book-popup').hide();
+            $('.book-frm').contents().remove();            
+            $(".pop-frm form").appendTo(".book-frm");
+            $('body').css('overflow','auto');
+        })
+
+        $('#datetimepicker').datetimepicker({
+            format: 'dd/MM/yyyy HH:mm PP',
+            pick12HourFormat: true,
+            language: 'en'
+        });   
+
+        $("#get_appnt").click(function (e) {
+            e.preventDefault();
+            $('input,textarea').css('border', '0');
+            var name = $("#name").val();
+            var phone = $("#phone").val();
+            var sel1 = $("#sel1").val();
+            var dtime = $("#dtime").val();
+            var pacinput = $("#pacinput").val();  
+            var msg = $("#msg").val();          
+            
+            $.ajax({
+                url: "submit.php",
+                type: 'POST',
+                data: {
+                    name: name,
+                    phone: phone,
+                    sel1: sel1,
+                    dtime: dtime,
+                    pacinput: pacinput,
+                    msg: msg
+                },
+                dataType: 'json',
+                success: function (result) {
+                    $('.error').remove();
+                    if (result.msg == 'failure') {
+                        //$('<div class="error">' + result.value + '</div>').insertAfter(result.id);
+                        $(result.id).css("border", '2px solid red');
+                    }
+                    if (result.msg == 'success') {
+                        $("#name").val('');
+                        $("#phone").val('');
+                        $("#sel1").val('');
+                        $("#dtime").val('');
+                        $("#pacinput").val('');  
+                        $("#msg").val('');   
+                        $("#successmessage").text("data sent sucessfully");
+                    }
+                }
+            });
+        });
+
+
+    });
+</script>
+<script>
+  // This example requires the Places library. Include the libraries=places
+  // parameter when you first load the API. For example:
+  // <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places">
+
+  function initMap() {
+    var map = new google.maps.Map(document.getElementById('map'), {
+      center: {lat: -33.8688, lng: 151.2195},
+      zoom: 13
+    });
+    var card = document.getElementById('pac-card');
+    var input = document.getElementById('pacinput');
+    var types = document.getElementById('type-selector');
+    var strictBounds = document.getElementById('strict-bounds-selector');
+
+    map.controls[google.maps.ControlPosition.TOP_RIGHT].push(card);
+
+    var autocomplete = new google.maps.places.Autocomplete(input);
+
+    // Bind the map's bounds (viewport) property to the autocomplete object,
+    // so that the autocomplete requests use the current map bounds for the
+    // bounds option in the request.
+    autocomplete.bindTo('bounds', map);
+
+    // Set the data fields to return when the user selects a place.
+    autocomplete.setFields(
+        ['address_components', 'geometry', 'icon', 'name']);
+
+    var infowindow = new google.maps.InfoWindow();
+    var infowindowContent = document.getElementById('infowindow-content');
+    infowindow.setContent(infowindowContent);
+    var marker = new google.maps.Marker({
+      map: map,
+      anchorPoint: new google.maps.Point(0, -29)
+    });
+
+    autocomplete.addListener('place_changed', function() {
+      infowindow.close();
+      marker.setVisible(false);
+      var place = autocomplete.getPlace();
+      if (!place.geometry) {
+        // User entered the name of a Place that was not suggested and
+        // pressed the Enter key, or the Place Details request failed.
+        window.alert("No details available for input: '" + place.name + "'");
+        return;
+      }
+
+      // If the place has a geometry, then present it on a map.
+      if (place.geometry.viewport) {
+        map.fitBounds(place.geometry.viewport);
+      } else {
+        map.setCenter(place.geometry.location);
+        map.setZoom(17);  // Why 17? Because it looks good.
+      }
+      marker.setPosition(place.geometry.location);
+      marker.setVisible(true);
+
+      var address = '';
+      if (place.address_components) {
+        address = [
+          (place.address_components[0] && place.address_components[0].short_name || ''),
+          (place.address_components[1] && place.address_components[1].short_name || ''),
+          (place.address_components[2] && place.address_components[2].short_name || '')
+        ].join(' ');
+      }
+
+      infowindowContent.children['place-icon'].src = place.icon;
+      infowindowContent.children['place-name'].textContent = place.name;
+      infowindowContent.children['place-address'].textContent = address;
+      infowindow.open(map, marker);
+    });
+
+    // Sets a listener on a radio button to change the filter type on Places
+    // Autocomplete.
+    function setupClickListener(id, types) {
+      var radioButton = document.getElementById(id);
+      radioButton.addEventListener('click', function() {
+        autocomplete.setTypes(types);
+      });
+    }
+
+    setupClickListener('changetype-all', []);
+    setupClickListener('changetype-address', ['address']);
+    setupClickListener('changetype-establishment', ['establishment']);
+    setupClickListener('changetype-geocode', ['geocode']);
+
+    document.getElementById('use-strict-bounds')
+    .addEventListener('click', function() {
+      console.log('Checkbox clicked! New state=' + this.checked);
+      autocomplete.setOptions({strictBounds: this.checked});
+    });
+  }
+
+ 
+</script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyADi29V-NmIIXz2q_vhfeVAjLLCF0rmh_4&libraries=places&callback=initMap"
+    async defer></script>
+</body>
+</html>

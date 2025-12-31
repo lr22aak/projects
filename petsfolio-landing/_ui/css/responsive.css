@@ -1,0 +1,405 @@
+/* responsive styles for laptop */
+@media (max-width:1199px){
+	.container{
+		width: 950px;
+        padding: 0;
+	}
+    .header .navbar-nav>li>a{
+        padding: 27px 10px 10px;
+    }
+    .banner_content{
+        padding-top: 70px;
+    }
+    .our_app .right .content{
+        padding-left: 37px;
+    }
+    .banner{
+        margin-top: 70px;
+        height: 494px;
+    }
+    .banner_content .content{
+        margin-top: 0;
+    }
+    .banner_content .content .left h2{
+        font-size: 40px;
+        line-height: 50px;
+    }
+    .banner .appointment-form-wrapper h3{
+        font-size: 15px;
+    }
+    .banner .inpt_fields{
+        padding-bottom: 10px;
+    }
+    .banner .appointment-form-wrapper input[type="submit"]{
+        padding: 9px 24px;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    .our_app .app_btn .btn{
+        min-width: 210px;
+        padding: 15px 15px 10px 27px;
+    }
+    .certified .content ul li{
+        width: 44%;
+        margin: 40px 12px;
+    }
+    .our_fees ul li{
+        font-size: 17px;    
+    }
+
+
+
+}
+/* responsive styles for tablet/ipad */
+@media (max-width:979px){
+	.container{
+		width: 737px;
+	}
+	.banner_slider_main .owl-carousel .owl-nav button.owl-prev{
+	  left: -30px;
+	}
+	.banner_slider_main .owl-carousel .owl-nav button.owl-next{
+	  right: -30px;
+	}
+    .header{
+        padding: 10px 0;
+    }
+    .header.stycky_header{
+        padding: 3px 0 5px;
+    }
+    .header .logo{
+        width: 130px;
+    }
+    .header .logo img{
+        width: 121px;
+    }
+    .header .navbar-nav>li>a{
+        padding: 18px 10px 10px 9px;
+        font-size: 12px;
+    }
+    .banner{
+        margin-top: 40px;
+    }
+    .our_fees ul li{
+        padding: 10px 0;
+        font-size: 14px;
+    }
+    .banner_content .content .left h2{
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .how_works,.bannert-slider,.certified,
+    .feeding,.lovers,.testimonials{
+        padding: 40px 0;
+    }
+    .map{
+        padding: 40px 0 0;
+    }
+    .map img{
+        height: 350px;
+    }
+    .our_fees,.about_us{
+        padding: 30px 0;
+    }
+    .bannert-slider h2,.how_works h2,.certified h2,
+    .testimonials h2,.lovers h2,.feeding h2,.map h2{
+        font-size: 2.5em;
+    }
+    .our_app h2{
+        font-size: 3em;
+    }
+    .double-heading h2{
+        font-size: 32px;
+    }
+    .double-heading h3{
+        font-size: 65px;
+    }
+    .our_app .app_btn{
+        margin: 20px 4px 0;
+    }
+    .our_app .app_btn .btn{
+        padding: 12px 10px 6px 20px;
+    }
+    .map p{
+        max-width: 700px;
+        margin: 0 auto 40px;
+    }
+    .appointment .content_inner h3{
+        font-size: 17px;
+    }
+    .appointment .appointment-form-wrapper h3{
+        font-size: 18px;
+        line-height: 30px;
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+    .appointment .content_inner{
+        padding: 37px 0;
+    }
+    .appointment .left .content{
+        margin-top: 80px;
+    }
+    .certified .content ul li{
+        width: 41%;
+    }
+    .banner .appointment-form-wrapper h3{
+        font-size: 14px;
+    }
+    .banner .appointment-form-wrapper .col-md-12{
+        padding: 0;
+    }
+    .banner .appointment-form-wrapper input[type="text"], .banner .appointment-form-wrapper input[type="email"],
+    .banner .appointment-form-wrapper input[type="url"], .banner .appointment-form-wrapper input[type="password"],
+    .banner .appointment-form-wrapper select{
+        padding: 6px 10px;
+        height: 34px;
+        margin: 3px 0 !important;
+    }
+    .banner .appointment-form-wrapper input[type="submit"]{
+        padding: 11px 15px;
+    }
+    .certified .content ul li .certified_icon{
+        height: 50px;
+    }
+    .our_app .right .content{
+        padding-left: 20px;
+    }
+    .our_app .app_btn .btn{
+        min-width: 180px;
+    }
+    .our_fees .pricing_head h4{
+        font-size: 18px;    
+    }
+    .our_fees .pricing_head{
+        padding: 15px 10px 5px;
+    }
+    .our_fees ul{
+        padding: 15px 20px;
+        min-height: 264px;
+    }
+    .our_fees ul li{
+        padding: 5px 0;
+        font-size: 13px;
+    }
+    .banner form .content{
+        padding: 10px 15px;
+        margin-bottom: 10px;
+    }
+    .banner .appointment-form-wrapper{
+        margin-top: 20px;
+    }
+}
+/* responsive styles for mobile */
+@media (max-width:767px){
+	.container{
+		width: 90%;
+	}
+    .official{
+        width: 300px;
+    }
+    p{
+        font-size: 16px !important;
+    }
+    .header .logo{
+        width: 100%;
+    }
+	.banner_slider_main {
+	    margin: 20px auto 0;
+	    width: 81%;
+	}	
+    .navbar {
+        min-height: auto;
+        margin-bottom: 0;
+    }
+    .navbar-default .navbar-toggle .icon-bar {
+        background-color: #00bd70;
+    }
+    .navbar-default .navbar-brand {
+        color: #777;
+        padding: 9px 10px;
+    }
+    .navbar-header{
+      background: #494748;
+      padding: 8px 0;
+    }
+    .navbar-collapse{
+    	border: none;
+    	box-shadow: none;
+        width: 100%;
+        text-align: center;
+    }
+    .header .navbar-nav>li>a {
+        padding: 10px;
+        font-size: 16px;
+        line-height: 20px;
+        margin-left: 30px;
+    }
+    .map img{
+        height: 150px;
+    }
+    .our_fees .pricing_content{
+        margin: 15px 0;
+    }
+    .bannert-slider h2, .how_works h2, .certified h2, .testimonials h2, .lovers h2, .feeding h2, .map h2{
+        font-size: 25px;
+        line-height: 35px;
+        margin-bottom: 15px;
+    }
+    .how_works, .bannert-slider, .certified, .feeding, .lovers, .testimonials{
+        padding: 25px 0;
+    }
+    .map{
+        padding: 20px 0 0;
+    }
+    .footer{
+        padding: 15px 0;
+    }
+    .footer p{
+        font-size: 11px !important;
+    }
+    .banner{
+        height: auto;
+    }
+    .how_works .same{
+        width: 280px;
+        float: none;
+        margin: 0 auto 30px;
+    }
+    .how_works .same h4{
+        min-height: auto;
+    }
+    .how_works .same img{
+        margin-bottom: 15px;
+    }
+    .how_works p{
+        margin-bottom: 15px;
+    }
+    .about_us .content{
+        margin-bottom: 10px;
+    }
+    .about_us .right img{
+        margin-bottom: 20px;
+    }
+    a.btn-about{
+        display: table;
+        margin: 0 auto;
+    }
+    .double-heading h2{
+        font-size: 22px;
+        line-height: 40px;
+    }
+    .double-heading h3{
+        font-size: 40px;
+    }
+    .our_fees .content{
+        margin-bottom: 10px;
+    }
+    .our_app .right .content{
+        padding: 0;
+    }
+    .our_app .app_btn .btn{
+        min-width: 127px;
+        padding: 12px 4px 6px 8px;
+    }
+    .our_app .app_btn .btn .image{
+        margin-right: 5px;
+    }
+    .our_app .app_btn .btn .text small{
+        font-size: 7px;
+    }
+    .our_app .app_btn .btn .text strong{
+        font-size: 1em; 
+    }
+    .appointment .petapalozza-appointment-form{
+        clear: both;
+    }
+    .appointment .left .content{
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+    .our_app .pull-right{
+        float: none !important;
+        margin: 0 auto;
+    }
+    .lovers ul li{
+        margin-bottom: 5px;
+    }
+    .certified .content ul li{
+        width: 46%;
+        margin: 20px 4px;
+    }
+    .navbar-header{
+        background-color: transparent;
+        padding: 0;
+    }
+    .header{
+        padding: 5px 0;
+    }
+    .header.stycky_header{
+        padding: 0;
+    }
+    .navbar-toggle{
+        margin-right: 0;
+        right: -10px;
+    }
+    .navbar .nav>li{
+        float: none;
+        display: block;
+    }
+    .our_fees ul{
+        min-height: inherit;
+    }
+    .about_us ul li, .our_app ul li{
+        width: 100%;
+    }
+    .banner_content .content{
+        margin-bottom: 50px;
+    }
+    .banner .appointment-form-wrapper h3{
+        font-size: 13px;
+    }
+    .banner .appointment-form-wrapper p{
+        font-size: 12px !important;
+    }
+    .testimonials .testi_slider h4{
+        margin-bottom: 15px;
+    }
+    .navbar .nav{
+        width: 100%;
+    }
+    .book-popup .popfrm-content{
+        max-width: 80%;
+    }
+    .book-popup .content h3{
+        font-size: 18px;
+        line-height: 22px;
+    }
+    .book-popup .content{
+        padding: 10px 15px;
+    }
+    .book-popup .content p{
+        font-size: 14px !important;
+    }
+    .book-popup .appointment-form-wrapper input[type="text"], .book-popup .appointment-form-wrapper input[type="email"], 
+    .book-popup .appointment-form-wrapper input[type="url"], .book-popup .appointment-form-wrapper input[type="password"], 
+    .book-popup .appointment-form-wrapper select{
+        font-size: 13px;
+        line-height: 30px;
+        padding: 6px 10px;
+        height: 30px;
+        margin: 3px 0 !important;
+    }
+    .book-popup .appointment-form-wrapper textarea{
+        font-size: 13px;
+        line-height: 20px;
+    }
+    .book-popup .appointment-form-wrapper input[type="submit"]{
+        padding: 5px 24px;
+    }
+    .book-popup .inpt_fields{
+        padding-bottom: 10px;
+    }
+    .header .logo img{
+        margin-left: 10px;
+    }
+}
